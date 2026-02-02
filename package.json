@@ -1,0 +1,38 @@
+{
+  "name": "vanjsx-loader",
+  "version": "0.1.0",
+  "description": "JSX support for VanJs",
+  "exports": {
+    ".": {
+      "import": "./src/index.js"
+    },
+    "./*": {
+      "import": "./src/loaders/*/index.js"
+    }
+  },
+  "keywords": [
+    "vanjs",
+    "jsx"
+  ],
+  "homepage": "https://github.com/zakarialaoui10/vanjsx#readme",
+  "bugs": {
+    "url": "https://github.com/zakarialaoui10/vanjsx/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zakarialaoui10/vanjsx.git"
+  },
+  "license": "MIT",
+  "author": "zakaria elalaoui",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "acorn": "^8.15.0",
+    "acorn-jsx": "^5.3.2",
+    "acorn-walk": "^8.3.4",
+    "escodegen": "^2.1.0"
+  }
+}
